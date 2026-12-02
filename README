@@ -1,0 +1,37 @@
+# Student Record Management System
+
+## Project Description
+A menu-driven Student Record Management System developed in C programming.
+
+The project uses a singly linked list to manage student records and demonstrates dynamic memory allocation, modular programming, searching, sorting, file handling, and linked-list operations.
+
+## Features
+- Add student records
+- Delete records by roll number or name
+- Display student records
+- Modify student details
+- Save and load records using `student.dat`
+- Sort records by name or percentage
+- Delete all records
+- Reverse the linked list
+
+## Files
+The project is divided into multiple C source files and a header file.
+
+## Compilation
+Compile the project using GCC:
+
+```bash
+gcc *.c -o student
+```
+
+If your project contains more than one `main()` function, compile only the required source files.
+
+## Execution
+
+```bash
+./student
+```
+
+## Language
+C Programming
